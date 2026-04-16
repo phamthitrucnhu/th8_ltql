@@ -1,0 +1,200 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\BuoiTH8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|z:\\buoith8\\quanlybanhang\\forms\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\forms\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|z:\\buoith8\\quanlybanhang\\forms\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\forms\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|z:\\buoith8\\quanlybanhang\\reports\\rptthongkesanpham.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\reports\\rptthongkesanpham.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|z:\\buoith8\\quanlybanhang\\reports\\frmthongkedoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\reports\\frmthongkedoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|z:\\buoith8\\quanlybanhang\\reports\\frminhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\reports\\frminhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|z:\\buoith8\\quanlybanhang\\reports\\frmthongkedoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\reports\\frmthongkedoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|z:\\buoith8\\quanlybanhang\\reports\\frminhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\reports\\frminhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|z:\\buoith8\\quanlybanhang\\reports\\rptinhoadon.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\reports\\rptinhoadon.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|z:\\buoith8\\quanlybanhang\\reports\\frmthongkesanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\reports\\frmthongkesanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|z:\\buoith8\\quanlybanhang\\reports\\rptthongkedoanhthu.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\reports\\rptthongkedoanhthu.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|z:\\buoith8\\quanlybanhang\\reports\\qlbhdataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{9725EC97-9D6E-4BFB-815C-98909EB0EEB8}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\reports\\qlbhdataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "Z:\\BuoiTH8\\QuanLyBanHang\\Forms\\frmMain.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Forms\\frmMain.cs",
+              "ToolTip": "Z:\\BuoiTH8\\QuanLyBanHang\\Forms\\frmMain.cs",
+              "RelativeToolTip": "QuanLyBanHang\\Forms\\frmMain.cs",
+              "ViewState": "AQIAAEQAAAAAAAAAAAAwwFwAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:29:14.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "Z:\\BuoiTH8\\QuanLyBanHang\\Forms\\frmMain.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Forms\\frmMain.cs",
+              "ToolTip": "Z:\\BuoiTH8\\QuanLyBanHang\\Forms\\frmMain.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHang\\Forms\\frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:28:35.236Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmInHoaDon.cs",
+              "DocumentMoniker": "Z:\\BuoiTH8\\QuanLyBanHang\\Reports\\frmInHoaDon.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Reports\\frmInHoaDon.cs",
+              "ToolTip": "Z:\\BuoiTH8\\QuanLyBanHang\\Reports\\frmInHoaDon.cs",
+              "RelativeToolTip": "QuanLyBanHang\\Reports\\frmInHoaDon.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAA0wCUAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:10:41.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmInHoaDon.cs [Design]",
+              "DocumentMoniker": "Z:\\BuoiTH8\\QuanLyBanHang\\Reports\\frmInHoaDon.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Reports\\frmInHoaDon.cs",
+              "ToolTip": "Z:\\BuoiTH8\\QuanLyBanHang\\Reports\\frmInHoaDon.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHang\\Reports\\frmInHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:09:35.878Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmThongKeDoanhThu.cs [Design]",
+              "DocumentMoniker": "Z:\\BuoiTH8\\QuanLyBanHang\\Reports\\frmThongKeDoanhThu.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Reports\\frmThongKeDoanhThu.cs",
+              "ToolTip": "Z:\\BuoiTH8\\QuanLyBanHang\\Reports\\frmThongKeDoanhThu.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHang\\Reports\\frmThongKeDoanhThu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T08:37:52.484Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "rptThongKeSanPham.rdlc [Design]",
+              "DocumentMoniker": "Z:\\BuoiTH8\\QuanLyBanHang\\Reports\\rptThongKeSanPham.rdlc",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Reports\\rptThongKeSanPham.rdlc",
+              "ToolTip": "Z:\\BuoiTH8\\QuanLyBanHang\\Reports\\rptThongKeSanPham.rdlc [Design]",
+              "RelativeToolTip": "QuanLyBanHang\\Reports\\rptThongKeSanPham.rdlc [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2026-03-19T08:21:05.71Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmThongKeSanPham.cs",
+              "DocumentMoniker": "Z:\\BuoiTH8\\QuanLyBanHang\\Reports\\frmThongKeSanPham.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Reports\\frmThongKeSanPham.cs",
+              "ToolTip": "Z:\\BuoiTH8\\QuanLyBanHang\\Reports\\frmThongKeSanPham.cs",
+              "RelativeToolTip": "QuanLyBanHang\\Reports\\frmThongKeSanPham.cs",
+              "ViewState": "AQIAADsAAAAAAAAAAAAIwFAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T07:18:49.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmThongKeDoanhThu.cs",
+              "DocumentMoniker": "Z:\\BuoiTH8\\QuanLyBanHang\\Reports\\frmThongKeDoanhThu.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Reports\\frmThongKeDoanhThu.cs",
+              "ToolTip": "Z:\\BuoiTH8\\QuanLyBanHang\\Reports\\frmThongKeDoanhThu.cs",
+              "RelativeToolTip": "QuanLyBanHang\\Reports\\frmThongKeDoanhThu.cs",
+              "ViewState": "AQIAACAAAAAAAAAAAAAIwDIAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T07:48:47.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "rptInHoaDon.rdlc [Design]",
+              "DocumentMoniker": "Z:\\BuoiTH8\\QuanLyBanHang\\Reports\\rptInHoaDon.rdlc",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Reports\\rptInHoaDon.rdlc",
+              "ToolTip": "Z:\\BuoiTH8\\QuanLyBanHang\\Reports\\rptInHoaDon.rdlc [Design]",
+              "RelativeToolTip": "QuanLyBanHang\\Reports\\rptInHoaDon.rdlc [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2026-03-19T08:10:58.794Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "rptThongKeDoanhThu.rdlc [Design]",
+              "DocumentMoniker": "Z:\\BuoiTH8\\QuanLyBanHang\\Reports\\rptThongKeDoanhThu.rdlc",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Reports\\rptThongKeDoanhThu.rdlc",
+              "ToolTip": "Z:\\BuoiTH8\\QuanLyBanHang\\Reports\\rptThongKeDoanhThu.rdlc [Design]",
+              "RelativeToolTip": "QuanLyBanHang\\Reports\\rptThongKeDoanhThu.rdlc [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2026-03-19T07:35:57.413Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "QLBHDataSet.xsd",
+              "DocumentMoniker": "Z:\\BuoiTH8\\QuanLyBanHang\\Reports\\QLBHDataSet.xsd",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Reports\\QLBHDataSet.xsd",
+              "ToolTip": "Z:\\BuoiTH8\\QuanLyBanHang\\Reports\\QLBHDataSet.xsd",
+              "RelativeToolTip": "QuanLyBanHang\\Reports\\QLBHDataSet.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2026-03-19T08:11:53.102Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
